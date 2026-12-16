@@ -1,0 +1,54 @@
+openapi: 3.1.0
+info: {title: Resume Analyzer, version: 1.0.0}
+paths:
+  /analyze:
+    post:
+      operationId: analyze
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resume]
+              properties:
+                resume: {type: string, minLength: 1, maxLength: 12000, pattern: '\S'}
+      responses:
+        '200':
+          description: Explicit skills with supporting quotes
+          content:
+            application/json:
+              schema:
+                $ref: './src/main/resources/skills.schema.json'
+        '400': {description: Invalid request}
+        '502': {description: Model or evidence failure}
+        '504': {description: Model deadline exceeded}
+
+  /compare:
+    post:
+      operationId: compare
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [resume, jobDescription]
+              properties:
+                resume: {type: string, minLength: 1, maxLength: 12000}
+                jobDescription: {type: string, minLength: 1, maxLength: 12000}
+      responses:
+        '200':
+          description: Coverage of recognized job skills
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  matched: {type: array, items: {type: string}}
+                  missing: {type: array, items: {type: string}}
+                  coveragePercent: {type: [integer, 'null']}
+                  questions: {type: array, items: {type: string}}
+        '400': {description: Invalid input}
+        '502': {description: Model or evidence failure}
+        '504': {description: Model deadline exceeded}

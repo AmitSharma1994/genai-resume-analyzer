@@ -1,0 +1,68 @@
+[
+  {
+    "resume": "Built Java and Spring Boot services.",
+    "expected": [
+      "Java",
+      "Spring Boot"
+    ]
+  },
+  {
+    "resume": "Managed AWS resources with Python.",
+    "expected": [
+      "AWS",
+      "Python"
+    ]
+  },
+  {
+    "resume": "Published Kafka events.",
+    "expected": [
+      "Kafka"
+    ]
+  },
+  {
+    "resume": "Packaged Java services in Docker.",
+    "expected": [
+      "Java",
+      "Docker"
+    ]
+  },
+  {
+    "resume": "Optimized PostgreSQL queries.",
+    "expected": [
+      "PostgreSQL"
+    ]
+  },
+  {
+    "resume": "Maintained Redis caches on Kubernetes.",
+    "expected": [
+      "Redis",
+      "Kubernetes"
+    ]
+  },
+  {
+    "resume": "Wrote SQL reports.",
+    "expected": [
+      "SQL"
+    ]
+  },
+  {
+    "resume": "Created JavaScript dashboards.",
+    "expected": []
+  },
+  {
+    "resume": "Used Python and Redis.\nDeployed to AWS.",
+    "expected": [
+      "Python",
+      "Redis",
+      "AWS"
+    ]
+  },
+  {
+    "resume": "Built Spring Boot consumers for Kafka with Java.",
+    "expected": [
+      "Spring Boot",
+      "Kafka",
+      "Java"
+    ]
+  }
+]
